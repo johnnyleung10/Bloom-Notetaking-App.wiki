@@ -11,14 +11,14 @@ We meet MWF through the week. Meeting minutes are tracked [here](https://github.
 
 ## Project Details
 1. [Introduction](/johnnyleung10/Bloom-Notetaking-App/wiki/Introduction)
-1. [Requirements](/a388shar/cs398-project/-/wikis/Requirements)
-1. [Project Plan](/a388shar/cs398-project/-/wikis/Project-Plan)
-1. [User Persona](/a388shar/cs398-project/-/wikis/User-Persona)
-1. [Analysis & Design](/a388shar/cs398-project/-/wikis/Analysis-&-Design)
-1. [Implementation](/a388shar/cs398-project/-/wikis/Implementation)
-1. [Testing](/a388shar/cs398-project/-/wikis//Testing)
-1. [Releases](/a388shar/cs398-project/-/wikis/Releases)
-1. [Profiler](/a388shar/cs398-project/-/wikis/Profiler)
+1. [Requirements](/johnnyleung10/Bloom-Notetaking-App/wiki/Requirements)
+1. [Project Plan](/johnnyleung10/Bloom-Notetaking-App/wiki/Project-Plan)
+1. [User Persona](//johnnyleung10/Bloom-Notetaking-App/wiki/User-Persona)
+1. [Analysis & Design](/johnnyleung10/Bloom-Notetaking-App/wiki/Analysis-&-Design)
+1. [Implementation](/johnnyleung10/Bloom-Notetaking-App/wiki/Implementation)
+1. [Testing](/johnnyleung10/Bloom-Notetaking-App/wiki/Testing)
+1. [Releases](/johnnyleung10/Bloom-Notetaking-App/wiki/Releases)
+1. [Profiler](/johnnyleung10/Bloom-Notetaking-App/wiki/Profiler)
 
 
 ## Usage Instructions
