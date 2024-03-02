@@ -24,7 +24,7 @@ We meet MWF through the week. Meeting minutes are tracked [here](https://github.
 ## Usage Instructions
 Here are some basic instructions for using Bloom.  
 
-Refer to screenshots [here](https://git.uwaterloo.ca/a388shar/cs398-project/-/snippets), specific ones are linked to each section as well
+Refer to screenshots [here](/johnnyleung10/Bloom-Notetaking-App/tree/master/Wiki/Screenshots), specific ones are linked to each section as well
 
 Folders Tab (![folders](https://git.uwaterloo.ca/a388shar/cs398-project/-/snippets/179))
 * Notes-New to create a new note (automatically goes in the uncategorized folder)
