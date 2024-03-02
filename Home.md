@@ -26,7 +26,7 @@ Here are some basic instructions for using Bloom.
 
 Refer to screenshots [here](/johnnyleung10/Bloom-Notetaking-App/tree/master/Wiki/Screenshots), specific ones are linked to each section as well
 
-Folders Tab (![folders](https://git.uwaterloo.ca/a388shar/cs398-project/-/snippets/179))
+[Folders Tab](/johnnyleung10/Bloom-Notetaking-App/tree/master/Wiki/Screenshots/folders.png)
 * Notes-New to create a new note (automatically goes in the uncategorized folder)
 * Notes-More Actions-New to create a new folder
 * Notes-More Actions-Select-Delete to delete the selected folder(s)
@@ -34,7 +34,7 @@ Folders Tab (![folders](https://git.uwaterloo.ca/a388shar/cs398-project/-/snippe
 * Notes-More Actions-Deselect All to deselect all folders
   
 
-Notes Tab (More Actions Toggled) (![more-actions](https://git.uwaterloo.ca/a388shar/cs398-project/-/snippets/174))
+[Notes Tab (More Actions Toggled)] (/johnnyleung10/Bloom-Notetaking-App/tree/master/Wiki/Screenshots/notes.png)
 * Notes-Folder-New to create a new note in the current folder
 * Notes-Folder-More Actions-Select All to select all notes in the current folder
 * Notes-Folder-More Actions-Deselect All to deselect all notes in the current folder
