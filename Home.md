@@ -10,7 +10,7 @@ We meet MWF through the week. Meeting minutes are tracked [here](https://github.
 
 
 ## Project Details
-1. [Introduction](/j82leung/Bloom-Notetaking-App/-/wikis/Introduction)
+1. [Introduction](/johnnyleung10/Bloom-Notetaking-App/wiki/Introduction)
 1. [Requirements](/a388shar/cs398-project/-/wikis/Requirements)
 1. [Project Plan](/a388shar/cs398-project/-/wikis/Project-Plan)
 1. [User Persona](/a388shar/cs398-project/-/wikis/User-Persona)
