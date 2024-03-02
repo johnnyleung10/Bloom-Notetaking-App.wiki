@@ -13,7 +13,7 @@ The goal of sprint 1 is to setup the app infrastructure and get some of the basi
 * Create and delete folders and notes
 * Automatic local saving of notes and folders
 ### APK
-[Version 1.1](uploads/37059ac48a325d3d3f7cb0a09e403e4d/Sprint_1_APK.zip)
+[Version 1.1](/johnnyleung10/Bloom-Notetaking-App/blob/master/Wiki/Sprint_1_APK.zip)
 
 # Sprint 2
 ### Goal
@@ -30,7 +30,7 @@ The goal of sprint 2 is to get all of the required note features complete and se
 * Added searching/sorting for notes and folders
 * Enabled folder names to be changed without going through the edit menu 
 ### APK
-[Version 1.2](uploads/407010e40e71e6e8ec4bd34ade03841a/Sprint_2_APK.zip)
+[Version 1.2](/johnnyleung10/Bloom-Notetaking-App/blob/master/Wiki/Sprint_2_APK.zip)
 
 # Sprint 3
 ### Goal
@@ -44,4 +44,4 @@ The goal of sprint 3 is to add the Daily Entry to the app. As this is the final 
 * Added error handling to the backend service
 * Changed the UI after the user navigates to a folder with no notes in it
 ### APK
-[Version 1.3](uploads/e41c10c6c646659d74b1e2f3aaa8e8d5/Sprint_3_APK.zip)
+[Version 1.3](/johnnyleung10/Bloom-Notetaking-App/blob/master/Wiki/Sprint_3_APK.zip)
