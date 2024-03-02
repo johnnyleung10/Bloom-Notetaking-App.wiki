@@ -2,7 +2,7 @@
 # Winter 2022 Final Report
 **Bloom**: A note-taking app for Pixel 3 XL.  
 
-![icon](/uploads/02ab1184e235f10715ca71234179d470/icon.png)
+![icon](/johnnyleung10/Bloom-Notetaking-App/blob/master/Wiki/icon.png)
 
 Team 104: Ajay Sharma, Johnny Leung, Lucas Harvey, and Yolanda Yu.   
 
