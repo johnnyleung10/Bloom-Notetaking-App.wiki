@@ -34,7 +34,7 @@ Refer to screenshots [here](/johnnyleung10/Bloom-Notetaking-App/tree/master/Wiki
 * Notes-More Actions-Deselect All to deselect all folders
   
 
-[Notes Tab (More Actions Toggled)] (/johnnyleung10/Bloom-Notetaking-App/tree/master/Wiki/Screenshots/notes.png)
+[Notes Tab (More Actions Toggled)](/johnnyleung10/Bloom-Notetaking-App/tree/master/Wiki/Screenshots/more-actions.png)
 * Notes-Folder-New to create a new note in the current folder
 * Notes-Folder-More Actions-Select All to select all notes in the current folder
 * Notes-Folder-More Actions-Deselect All to deselect all notes in the current folder
@@ -42,19 +42,19 @@ Refer to screenshots [here](/johnnyleung10/Bloom-Notetaking-App/tree/master/Wiki
 * Notes-Folder-More Actions-Select-Move to move the selected note(s) to another folder
   
 
-Search Notes (![search](https://git.uwaterloo.ca/a388shar/cs398-project/-/snippets/175))
+[Search Notes](/johnnyleung10/Bloom-Notetaking-App/tree/master/Wiki/Screenshots/search.png)
 * Notes-Search Field to search for desired note(s)
 * Notes-Sort-Select Sort By to sort current notes/folders
 * Notes-Order By to change the ascending/descending display of the sorted notes/folders
   
 
-Note Editing Page (![note](https://git.uwaterloo.ca/a388shar/cs398-project/-/snippets/173))
+[Note Editing Page](/johnnyleung10/Bloom-Notetaking-App/tree/master/Wiki/Screenshots/notes.png)
 * Notes-Folder-Note-Bold to make text **bold**
 * Notes-Folder-Note-Italics to make text *italics*
 * Notes-Folder-Note-Underline to make text <ins>underlined</ins>
   
 
-Prompt Page (![empty-prompt](https://git.uwaterloo.ca/a388shar/cs398-project/-/snippets/177))
+[Prompt Page](/johnnyleung10/Bloom-Notetaking-App/tree/master/Wiki/Screenshots/prompt.png)
 * Prompt-Answer to answer the daily prompt
 * Prompt-Add Details to create a daily journal note
 * Prompt-Add Image to add an image supporting the prompt answer
@@ -62,7 +62,7 @@ Prompt Page (![empty-prompt](https://git.uwaterloo.ca/a388shar/cs398-project/-/s
 * Prompt-Submit to submit the entire entry (cannot be modified after submitted)
   
 
-Calendar Page (![calendar](https://git.uwaterloo.ca/a388shar/cs398-project/-/snippets/176))
+[Calendar Page](/johnnyleung10/Bloom-Notetaking-App/tree/master/Wiki/Screenshots/calendar.png)
 * Prompt-Calendar to view a collection by month of previous daily entry submissions 
 * Prompt-Calendar-Prompt to go back to today's prompt
 * Prompt-Calendar-Select to view the selected date's daily entry 
