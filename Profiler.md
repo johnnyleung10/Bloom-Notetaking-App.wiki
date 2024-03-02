@@ -12,7 +12,7 @@ This information will be store locally on the device as there are too many compl
 /data/data/com.example.notetakingapp/files/ProfileData.txt
 ```
 A output file for the profiler is provided.
-[ProfileData.txt](uploads/6d0ad7fbae744916b1160ec63b82d42c/ProfileData.txt)
+[ProfileData.txt](/johnnyleung10/Bloom-Notetaking-App/blob/master/Wiki/ProfileData.txt)
 
 # How to Use the Profiler
 On startup in `MainActivity` the profiler must be instantiated and the context of the app must be set in the `init` method.
@@ -30,8 +30,8 @@ profile?.profile(DESCRIPTION, TIMING)
 # How to Visualize the Data
 The data can be visualized using a python script. The output is bar graph similar to the one shown below. 
 
-<img src="uploads/f34e7557a02a63a562786ef3d9974138/image.png" alt="drawing" width="400"/>
+<img src="/johnnyleung10/Bloom-Notetaking-App/blob/master/Wiki/image.png" alt="drawing" width="400"/>
 
 The various bars represents different features that were timed. The height of the bar is the time it took to complete in milliseconds. If there is multiple times for one description then an average is taken.
 
-To try this visualization out first download this python script [cs_398_data.py](uploads/2693199f499b2a789f1ed1c4dce93ba2/cs_398_data.py). Then place the sample ProfileData.txt (provided above) into the same directory as the script. Then run the script to generate the bar graph. Note you will need `numpy` and `matplotlib`.
+To try this visualization out first download this python script [cs_398_data.py](/johnnyleung10/Bloom-Notetaking-App/blob/master/Wiki/cs_398_data.py). Then place the sample ProfileData.txt (provided above) into the same directory as the script. Then run the script to generate the bar graph. Note you will need `numpy` and `matplotlib`.
