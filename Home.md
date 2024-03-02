@@ -73,9 +73,9 @@ Refer to screenshots [here](/johnnyleung10/Bloom-Notetaking-App/tree/master/Wiki
 
 To install the final version of **Bloom**, use the version 1.3 installer below.
 
-[Version 1.3](uploads/e41c10c6c646659d74b1e2f3aaa8e8d5/Sprint_3_APK.zip) represents the final product release.
+[Version 1.3](/johnnyleung10/Bloom-Notetaking-App/tree/master/Wiki/Sprint_3_APK.zip) represents the final product release.
 
-To view previous releases of the app visit the [Releases](/a388shar/cs398-project/-/wikis/Releases) page.
+To view previous releases of the app visit the [Releases](/johnnyleung10/Bloom-Notetaking-App/wiki/Releases) page.
 
 ### Backend
 
