@@ -15,7 +15,7 @@ Building a mobile note-taking app for Android.
 * People who are on the go and want quick access to create, edit and read notes
 * Some examples:
 parents, students, professionals
-* [User Persona](uploads/f0cd5a59ab21fa4e28b5a50468ae79d5/User_Persona.pdf)
+* [User Persona](/johnnyleung10/Bloom-Notetaking-App/blob/master/Wiki/User_Persona.pdf)
 
 **Milestones**
 
